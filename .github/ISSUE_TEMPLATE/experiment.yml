@@ -1,0 +1,18 @@
+name: Experiment
+description: 提议可重复的生成或训练实验
+title: "experiment: "
+labels: [experiment]
+body:
+  - type: textarea
+    attributes:
+      label: 假设
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 控制变量与实验矩阵
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 评分指标

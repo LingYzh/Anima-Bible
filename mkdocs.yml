@@ -1,0 +1,124 @@
+site_name: Anima Bible
+site_description: Anima 动漫图像生成的模型、Prompt、训练与工作流参考书
+site_author: Anima Bible Contributors
+repo_name: Anima-Bible
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - content.tabs.link
+    - search.highlight
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - 首页: index.md
+  - 开始:
+      - 项目定位: 00-start/project-scope.md
+      - 阅读与贡献: 00-start/how-to-use.md
+      - 术语表: 00-start/glossary.md
+  - 模型原理:
+      - 概览: 01-model/index.md
+      - 官方版本: 01-model/official-variants.md
+      - 架构与组件: 01-model/architecture.md
+      - 许可证与使用边界: 01-model/license-and-safety.md
+      - 限制: 01-model/limitations.md
+  - Prompt Bible:
+      - 概览: 02-prompting/index.md
+      - 混合 Prompt: 02-prompting/hybrid-prompt.md
+      - Tag 顺序: 02-prompting/tag-order.md
+      - Quality 与 Meta: 02-prompting/quality-meta-tags.md
+      - Artist 标签: 02-prompting/artist-tags.md
+      - 自然语言 Caption: 02-prompting/captioning.md
+      - 权重与强调: 02-prompting/weighting.md
+      - 多角色: 02-prompting/multi-character.md
+      - Negative Prompt: 02-prompting/negative-prompt.md
+      - 模板: 02-prompting/templates.md
+      - 失败模式: 02-prompting/failure-modes.md
+  - 词典:
+      - 概览: 03-dictionaries/index.md
+      - 镜头与构图: 03-dictionaries/camera-composition.md
+      - 光照: 03-dictionaries/lighting.md
+      - 色彩: 03-dictionaries/color.md
+      - 材质: 03-dictionaries/material.md
+      - 动作与姿势: 03-dictionaries/pose-action.md
+      - 情绪与氛围: 03-dictionaries/mood-atmosphere.md
+      - 场景: 03-dictionaries/environment.md
+  - Artist 百科:
+      - 说明: 04-artists/index.md
+      - 条目模板: 04-artists/entry-template.md
+      - 组合实验: 04-artists/combination-matrix.md
+  - Character 百科:
+      - 说明: 05-characters/index.md
+      - 条目模板: 05-characters/entry-template.md
+      - 多角色关系: 05-characters/multi-character-relations.md
+  - Checkpoint:
+      - 总览: 06-checkpoints/index.md
+      - Anima 官方: 06-checkpoints/anima-official.md
+      - AnimaYume: 06-checkpoints/animayume.md
+      - WAI-Anima: 06-checkpoints/wai-anima.md
+      - 派生模型模板: 06-checkpoints/entry-template.md
+  - LoRA Bible:
+      - 总览: 07-lora/index.md
+      - 数据集: 07-lora/dataset.md
+      - Caption: 07-lora/caption.md
+      - 训练参数: 07-lora/training-parameters.md
+      - 角色 LoRA: 07-lora/character-lora.md
+      - 风格 LoRA: 07-lora/style-lora.md
+      - 测试与发布: 07-lora/evaluation-release.md
+  - ComfyUI Bible:
+      - 总览: 08-comfyui/index.md
+      - 最小工作流: 08-comfyui/minimal-workflow.md
+      - Sampler 与 Scheduler: 08-comfyui/sampler-scheduler.md
+      - 高分辨率: 08-comfyui/hires-upscale.md
+      - 区域提示: 08-comfyui/regional-prompt.md
+      - ControlNet 与参考图: 08-comfyui/control-reference.md
+      - Face Detailer: 08-comfyui/face-detailer.md
+      - OOM 与故障排查: 08-comfyui/troubleshooting.md
+  - 生产流程:
+      - 总览: 09-production/index.md
+      - 从需求到 Prompt: 09-production/brief-to-prompt.md
+      - 生成与筛选: 09-production/generate-select.md
+      - 修复与交付: 09-production/refine-deliver.md
+      - 数据集回流: 09-production/dataset-loop.md
+  - Prompt DSL:
+      - 总览: 10-schema/index.md
+      - 字段说明: 10-schema/field-reference.md
+      - 编译规则: 10-schema/compiler-rules.md
+      - 示例: 10-schema/examples.md
+  - Benchmark:
+      - 规范: 11-benchmarks/index.md
+      - Prompt 遵循: 11-benchmarks/prompt-adherence.md
+      - 角色一致性: 11-benchmarks/character-consistency.md
+      - 模型横评: 11-benchmarks/model-comparison.md
+  - 附录:
+      - 来源登记: 12-reference/sources.md
+      - 事实与置信度: 12-reference/evidence-levels.md
+      - 版本追踪: 12-reference/version-tracking.md
+      - 维护清单: 12-reference/maintenance-checklist.md

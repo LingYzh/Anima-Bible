@@ -1,0 +1,6 @@
+claim_id,page,claim,status,evidence_level,source_ids,last_verified,notes
+C-0001,docs/01-model/index.md,Anima is a 2B text-to-image model focused on anime and non-photorealistic art,verified,A,anima-official-hf,2026-07-18,
+C-0002,docs/01-model/official-variants.md,Official variants include Base Aesthetic and Turbo,verified,A,anima-official-hf,2026-07-18,
+C-0003,docs/08-comfyui/minimal-workflow.md,Anima is natively supported in ComfyUI and uses the listed model folders,verified,A,anima-official-hf,2026-07-18,
+C-0004,docs/02-prompting/tag-order.md,Official tag order groups metadata subject character series artist and general tags,verified,A,anima-official-hf,2026-07-18,
+C-0005,docs/06-checkpoints/animayume.md,AnimaYume recommends CFG 4-7 25-40 steps and Euler a with normal scheduler,verified,A,animayume-hf,2026-07-18,

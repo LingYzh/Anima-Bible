@@ -1,0 +1,18 @@
+name: Research task
+description: 核验模型、版本、参数、来源或社区说法
+title: "research: "
+labels: [research]
+body:
+  - type: textarea
+    attributes:
+      label: 需要核验的声明
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 已知来源
+  - type: textarea
+    attributes:
+      label: 验收条件
+    validations:
+      required: true

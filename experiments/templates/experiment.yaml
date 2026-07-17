@@ -1,0 +1,28 @@
+id: EXP-2026-001
+status: planned
+title: Tag-only vs caption-only vs hybrid
+hypothesis: Hybrid prompting improves identity anchoring and scene relationships.
+models:
+  - name: circlestone-labs/Anima
+    variant: base-v1.0
+    file_hash: TODO
+environment:
+  comfyui_version: TODO
+  gpu: TODO
+  vram_gb: TODO
+fixed:
+  width: 1024
+  height: 1024
+  steps: 40
+  cfg: 4.5
+  sampler: er_sde
+  scheduler: TODO
+seeds: [101, 202, 303, 404]
+variables:
+  prompt_mode: [tags, caption, hybrid]
+metrics:
+  - prompt_adherence
+  - character_identity
+  - composition
+  - anatomy
+  - style_quality

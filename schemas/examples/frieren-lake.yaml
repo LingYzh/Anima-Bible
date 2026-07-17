@@ -1,0 +1,33 @@
+profile: anima-base
+quality:
+  tags:
+    - masterpiece
+    - best quality
+    - score_7
+safety: safe
+subjects:
+  - count_tag: 1girl
+    character:
+      name: frieren
+      series: sousou no frieren
+    appearance:
+      - long silver hair
+      - green eyes
+    clothing:
+      - white dress
+    action: standing beside a crystal lake
+artists:
+  - '@hiten'
+scene:
+  location: forest lake
+  lighting: warm sunset light through the trees
+  mood: peaceful and magical
+camera:
+  shot: full body
+  angle: eye level
+  composition: spacious composition with visible environment
+negative:
+  - worst quality
+  - low quality
+  - blurry
+  - jpeg artifacts

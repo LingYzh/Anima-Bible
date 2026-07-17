@@ -1,0 +1,48 @@
+sources:
+  - id: anima-official-hf
+    title: circlestone-labs/Anima model card
+    type: official_model_card
+    url: https://huggingface.co/circlestone-labs/Anima
+    accessed: 2026-07-18
+    evidence_level: A
+    covers:
+      - model overview
+      - official variants
+      - installation
+      - generation settings
+      - prompting
+      - limitations
+      - license
+
+  - id: animayume-hf
+    title: duongve/AnimaYume model card
+    type: model_card
+    url: https://huggingface.co/duongve/AnimaYume
+    accessed: 2026-07-18
+    evidence_level: A
+    covers:
+      - model components
+      - recommended settings
+      - license
+
+  - id: mkdocs-official
+    title: MkDocs official documentation
+    type: official_docs
+    url: https://www.mkdocs.org/
+    accessed: 2026-07-18
+    evidence_level: A
+    covers:
+      - markdown documentation site
+      - local preview
+      - static deployment
+
+  - id: mkdocs-material
+    title: Material for MkDocs official documentation
+    type: official_docs
+    url: https://squidfunk.github.io/mkdocs-material/
+    accessed: 2026-07-18
+    evidence_level: A
+    covers:
+      - theme
+      - search
+      - responsive documentation

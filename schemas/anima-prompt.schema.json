@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/anima-prompt.schema.json",
+  "title": "Anima Prompt Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "profile": {
+      "type": "string",
+      "enum": [
+        "anima-base",
+        "anima-aesthetic",
+        "anima-turbo",
+        "custom"
+      ]
+    },
+    "quality": {
+      "type": "object",
+      "properties": {
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "year": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "safety": {
+      "type": "string",
+      "enum": [
+        "safe",
+        "sensitive",
+        "nsfw",
+        "explicit"
+      ]
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/subject"
+      },
+      "minItems": 1
+    },
+    "artists": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^@"
+      }
+    },
+    "scene": {
+      "$ref": "#/$defs/scene"
+    },
+    "camera": {
+      "type": "object",
+      "properties": {
+        "shot": {
+          "type": "string"
+        },
+        "angle": {
+          "type": "string"
+        },
+        "composition": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "negative": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "subjects"
+  ],
+  "$defs": {
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "count_tag": {
+          "type": "string"
+        },
+        "character": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "series": {
+              "type": "string"
+            }
+          }
+        },
+        "appearance": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "clothing": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pose": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "action": {
+          "type": "string"
+        }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "location": {
+          "type": "string"
+        },
+        "lighting": {
+          "type": "string"
+        },
+        "weather": {
+          "type": "string"
+        },
+        "mood": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
